@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BMI Calculator</string>
+    <string name="imc_tittle">Calculate BMI</string>
+    <string name="imc_weight">Weight :</string>
+    <string name="imc_height">Height :</string>
+    <string name="welcome">Welcome, %1$s</string>
+    <string name="edit_tittle">Update name</string>
+    <string name="edit_name">Name :</string>
+    <string name="edit_update">Update user</string>
+    <string name="edit_resp">Put a valid name</string>
+    <string name="splash_tittle">BMI Calculator</string>
+    <string name="history_tittle">History</string>
+    <string name="history_date">Date :</string>
+    <string name="history_time">Time :</string>
+    <string name="history_bmi">BMI</string>
+    <string name="register_tittle">User Register</string>
+    <string name="register_name">Name :</string>
+    <string name="register_save">Save User</string>
+    <string name="register_resp">Put a user name</string>
+    <string name="history_weight">Weight</string>
+    <string name="history_height">Height</string>
+    <string name="history_IMC">BMI</string>
+    <string name="main_resp">Put correct values</string>
+    <string name="main_estado">BMI: %.2f  State: %s</string>
+    <string name="estado_bajo_peso">Low weight</string>
+    <string name="estado_peso_normal">Normal weight</string>
+    <string name="estado_sobrepeso">Overweight</string>
+    <string name="estado_obesidad_1">Obesity I</string>
+    <string name="estado_obesidad_2">Obesity II</string>
+    <string name="estado_obesidad_3">Obesity III</string>
+    <string name="reg_email">Email :</string>
+    <string name="reg_pass">Password :</string>
+    <string name="inicio_tittle">Sing Up</string>
+    <string name="inicio_email">Email :</string>
+    <string name="inicio_pass">Password :</string>
+    <string name="inicio_sing">Sing Up</string>
+    <string name="register_reg">Sing Up</string>
+    <string name="inicio_reg">Sing In</string>
+    <string name="login_err">It couldnt read user</string>
+</resources>

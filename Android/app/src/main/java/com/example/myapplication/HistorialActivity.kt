@@ -5,6 +5,7 @@ import android.widget.ImageButton
 import android.widget.ListView
 import android.widget.SimpleAdapter
 import androidx.appcompat.app.AppCompatActivity
+import com.google.firebase.auth.FirebaseAuth
 
 class HistorialActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -12,7 +13,8 @@ class HistorialActivity : AppCompatActivity() {
         setContentView(R.layout.activity_historial)
 
         val db = DatabaseHelper(this)
-        val lista = db.obtenerHistorial(this)
+        val uid = FirebaseAuth.getInstance().currentUser?.uid ?: return
+        val lista = db.obtenerHistorial(this, uid)
 
         // traducir estado antes de mostrar
         for (item in lista) {

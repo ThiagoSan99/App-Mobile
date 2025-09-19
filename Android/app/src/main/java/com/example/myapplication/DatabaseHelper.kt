@@ -20,6 +20,7 @@ class DatabaseHelper(context: Context) : SQLiteOpenHelper(context, "imcDB", null
             """
             CREATE TABLE historial (
                 id INTEGER PRIMARY KEY AUTOINCREMENT,
+                uid TEXT,
                 username TEXT,
                 fecha TEXT,
                 hora TEXT,
@@ -37,10 +38,13 @@ class DatabaseHelper(context: Context) : SQLiteOpenHelper(context, "imcDB", null
         onCreate(db)
     }
 
-    fun obtenerHistorial(context: Context): ArrayList<HashMap<String, String>> {
+    fun obtenerHistorial(context: Context, uid: String): ArrayList<HashMap<String, String>> {
         val lista = ArrayList<HashMap<String, String>>()
         val db = readableDatabase
-        val cursor = db.rawQuery("SELECT * FROM historial ORDER BY id DESC", null)
+        val cursor = db.rawQuery(
+            "SELECT * FROM historial WHERE uid = ? ORDER BY id DESC",
+            arrayOf(uid) // 👈 filtra solo el usuario activo
+        )
 
         if (cursor.moveToFirst()) {
             do {

@@ -148,13 +148,16 @@ class MainActivity : AppCompatActivity() {
         val fecha = SimpleDateFormat("yyyy-MM-dd", Locale.getDefault()).format(Date())
         val hora = SimpleDateFormat("HH:mm:ss", Locale.getDefault()).format(Date())
 
+        val uid = auth.currentUser?.uid ?: return  // 👈 UID único del usuario logueado
+
+        values.put("uid", uid)
         values.put("username", username)
         values.put("fecha", fecha)
         values.put("hora", hora)
         values.put("peso", peso)
         values.put("altura", altura)
         values.put("imc", imc)
-        values.put("estado", estadoKey) // guarda clave interna
+        values.put("estado", estadoKey)
 
         db.insert("historial", null, values)
     }
